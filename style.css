@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+body {
+  color: #675c2d;
+  line-height: 1.6;
+}
+section {
+  padding: 2.5rem 1rem;
+  text-align: center;
+}
+
+h1,
+h2 {
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.75rem;
+  background: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 76px;
+}
+
+.feature {
+  margin-top: 1.5rem;
+}
+
+.steps .step {
+  margin-top: 1.25rem;
+}
+
+.steps span {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  background: black;
+  color: white;
+  border: radius 50%;
+  margin-bottom: 0.5rem;
+}
+
+.testimonal {
+  background: gold;
+  font-style: italic;
+}
+
+.pricing .card {
+  border: 1px solid;
+  padding: 1.75rem;
+  margin-top: 1rem;
+  border-radius: 10px;
+}
+
+.price {
+  font-size: 2rem;
+  color: #947485;
+}
+
+.highlighted {
+  background: #111827;
+  border-color: black;
+}
+
+.cta .btn {
+  background: white;
+  color: #780683;
+}
+
+.cta {
+  background: black;
+  color: white;
+}
+
+footer {
+  background: #111827;
+  color: yellow;
+  padding: 1rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .features,
+  .steps,
+  .pricing {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .feature,
+  .step,
+  .card {
+    width: 250px;
+  }
+}
